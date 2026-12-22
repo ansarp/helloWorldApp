@@ -12,6 +12,6 @@ public class HelloController {
     @GetMapping("/")
     public String helloworld()
     {
-       return "Welcome to Spring Boot";
+       return "Welcome to Spring Boot and RestAPI";
     }
 }
