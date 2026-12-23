@@ -15,3 +15,4 @@ public class HelloController {
        return "Welcome to Spring Boot and RestAPI with Docker CICD";
     }
 }
+
